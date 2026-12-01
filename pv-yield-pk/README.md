@@ -207,7 +207,7 @@ pv-yield-pk/
 │   └── cli.py              `python -m pvyield …`
 ├── tests/                  pytest suite (offline by default)
 ├── notebooks/analysis.ipynb
-└── docs/                   benchmark CSV, figures, screenshots, interview guide
+└── docs/                   benchmark CSV, figures, screenshots
 ```
 
 ## Author
