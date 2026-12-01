@@ -181,10 +181,8 @@ GitHub Actions runs lint and tests on Windows and Linux for every push ([`.githu
     │   └── cli.py                python -m pvyield …
     ├── tests/                    pytest suite
     ├── notebooks/analysis.ipynb  reproducible analysis
-    └── docs/                     benchmark, figures, screenshots, interview guide
+    └── docs/                     benchmark, figures, screenshots
 ```
-
-The `artifacts/`, `lib/` and `scripts/` folders are a TypeScript template left over from Replit. The app doesn't use them.
 
 ## Limitations
 
